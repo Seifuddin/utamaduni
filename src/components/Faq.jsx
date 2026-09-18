@@ -82,7 +82,7 @@ export default function FAQ() {
               transition={{ duration: 0.3, delay: index * 0.05 }}
               viewport={{ once: true }}
               className={`
-                rounded -xl border transition-all duration-300 overflow-hidden
+                rounded -xl border bg-amber-50 transition-all duration-300 overflow-hidden
                 ${openIndex === index
                   ? "bg-amber-50 border-gray-200 shadow-md"
                   : "bg-white border-gray-200 hover:border-slate-300 hover:shadow-sm"

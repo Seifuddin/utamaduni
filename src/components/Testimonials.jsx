@@ -46,7 +46,7 @@ export default function StoriesAndTestimonials() {
       role: "Partner Organization",
       quote:
         "Working with Utamaduni has shown us what true community-driven impact looks like — compassion, dedication, and unity.",
-      image: "/images/edited-photo.png",
+      image: "/images/Screenshot_20240909-072242.jpg",
     },
   ];
 
