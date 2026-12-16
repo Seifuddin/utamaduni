@@ -118,7 +118,7 @@ export default function SponsorProgram() {
             </div>
 
             {/* COMPACT STATISTICS */}
-            <div className="mt-3 grid grid-cols-3 divide-x divide-gray-200 rounded-lg border border-gray-200 bg-white py-3">
+            <div className="hidden mt-3 gridgrid-cols-3 divide-x divide-gray-200 rounded-lg border border-gray-200 bg-white py-3">
               {stats.map((stat) => (
                 <div key={stat.label} className="px-1.5 text-center">
                   <p className="text-lg font-bold text-[#172B3A] sm:text-xl">
@@ -190,7 +190,7 @@ export default function SponsorProgram() {
             </div>
 
             {/* SCRIPTURE */}
-            <div className="mt-4 border-l-2 border-rose-500 bg-white px-4 py-2.5">
+            <div className="hidden mt-4 border-l-2 border-rose-500 bg-white px-4 py-2.5">
               <p className="text-xs italic leading-5 text-gray-600">
                 "Whoever welcomes one of these little children in my name
                 welcomes me."
